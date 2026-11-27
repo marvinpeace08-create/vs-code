@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Students Form</title>
+</head>
+<body bgcolor="cyan">
+        <a href="../New 1/index.htm">HOME</a>
+
+    <table border="2" widith="85%" align="center" cellpadding="20">
+        <tr>
+            <td  align="center">
+                <h1>Students Registration Form</h1>
+            </td>
+        </tr>
+</table>
+<br>
+
+<form>
+    <table width="85%" align="center" cellpadding="8">
+        <tr>
+            <td width="20%"><b>Name :</b></td>
+            <td>
+                <input type="text" name="name"
+                        placeholder="enter full name"
+                        size="45">
+            </td>
+        </tr>
+    <tr>
+        <td width="20%"><b>Father's Name :</b></td>
+        <td>
+                <input type="text" name="Father"
+                       size="45">
+        </td>
+    </tr>
+
+    <tr>
+        <td><b>Mother's Name :</b></td>
+        <td>
+            <input type="text" name="mother"
+                   size="45">
+        </td>
+    </tr>
+
+    <tr>
+        <td><b>Phone Number :</b></td>
+        <td>
+            <input type="tel" name="phone"
+                   placeholder="07********"
+                   size="45">
+        </td>
+    </tr>
+
+    <tr>
+        <td><b>Email :</b></td>
+        <td>
+            <input type="email" name="email"
+                   placeholder="sample@example.com"
+                   size="45">
+        </td>
+    </tr>
+
+    <tr>
+        <td><b>Gender :</b></td>
+        <td>
+            <input type="radio" name="gender" value="male">
+            Male
+             <input type="radio" name="gender" value="female">
+             Female
+             <input type="radio" name="gender" value="other">
+            Other
+        </td>
+    </tr>
+
+    <tr>
+        <td><b>Date of Birth :</b></td>
+        <td>
+            <input type="text" name="day" size="5">
+            -
+            <input type="text" name="month" size="5">
+            -
+            <input type="text" name="year" size="8">
+
+            (dd-mm-yyyy)
+        </td>
+    </tr>
+
+<tr>
+    <td><b>Address :</b></td>
+    <td>
+        <input type="text"
+               name="address"
+               placeholder="street- House- Road-"
+               size="80">
+    </td>
+</tr>
+
+<tr>
+    <td><b>Blood Group :</b></td>
+    <td>
+        <select name="blood">
+            <option>Select</option>
+            <option>A+</option>
+            <option>A-</option>
+            <option>B+</option>
+            <option>B-</option>
+            <option>AB+</option>
+            <option>AB-</option>
+            <option>O+</option>
+            <option>O-</option>
+        </select>
+    </td>
+</tr>
+
+<tr>
+    <td><b>Department :</b></td>
+    <td>
+        <input type="radio" name="deparrtment" value="cse">
+        CSE
+        <input type="radio" name="department" value="eee">
+        EEE
+        <input type="radio" name="department" value="bba">
+        BBA
+    </td>
+</tr>
+
+<tr>
+    <td><b>Course :</b></td>
+    <td>
+        <input type="checkbox" name="course" value="c">
+        C
+
+        <input type="checkbox" name="course" value="cpp">
+        C++
+
+        <input type="checkbox" name="course" value="java">
+        Java
+
+        <input type="checkbox" name="course" value="ai">
+        AI
+
+        <input type="checkbox" name="course" value="machine learning">
+        Machine learning
+
+        <input type="checkbox" name="course" value="robotics">
+        Robotics
+    </td>
+</tr>
+
+<tr>
+    <td><b>Photo :</b></td>
+    <td>
+        <input type="file" name="photo">
+    </td>
+</tr>
+<br>
+
+
+<tr>
+    <td></td>
+    <td>
+        <input type="submit" value="Submit">
+        <input type="reset" value="reset">
+    </td>
+</tr>
+
+    </table>
+</form>
+    
+</body>
+</html>
